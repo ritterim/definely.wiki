@@ -1,1 +1,2 @@
-Welcome to the definely wiki!
+## Contribution
+  - [[Submitting PRs]]
